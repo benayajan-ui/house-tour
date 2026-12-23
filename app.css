@@ -56,3 +56,9 @@ body.free.onethumb #joy{left:92px;top:calc(100% - 104px - var(--sb));bottom:auto
 body.free.onethumb #joy.on{opacity:1}
 body.free.onethumb #joy::before{content:"";position:absolute;left:50%;top:8px;margin-left:-9px;border:9px solid transparent;border-top-width:0;border-bottom:11px solid rgba(251,248,242,.95)}
 @media(orientation:portrait){body.free.onethumb #joy{left:50%;top:calc(100% - 118px - var(--sb))}}
+
+#sheet .link{width:100%;box-sizing:border-box;border:1px solid #d9cfbf;border-radius:10px;padding:11px 12px;font:500 14px Heebo,sans-serif;background:#fff;color:#3a332a;margin-bottom:12px;text-overflow:ellipsis}
+#shared{position:fixed;left:50%;transform:translateX(-50%);top:calc(76px + var(--st));display:flex;align-items:center;gap:10px;background:rgba(30,27,23,.9);color:#fff;border-radius:12px;padding:6px 14px 6px 6px;font-weight:600;font-size:14px;white-space:nowrap;z-index:3}#shared button{background:#fff;color:#1e1b17;border-radius:9px;padding:7px 11px;min-height:36px;font-weight:600}
+@media(max-width:859px){#shared{left:auto;right:10px;transform:none;top:calc(130px + var(--st))}body.sheet #shared{visibility:hidden}}
+@media(max-height:480px){#shared{top:calc(64px + var(--st))}}
+body.free #shared{display:none}
