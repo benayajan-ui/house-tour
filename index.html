@@ -1,0 +1,11 @@
+<!doctype html><html lang="he" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover"><meta name="robots" content="noindex,nofollow"><meta name="theme-color" content="#1b1a18"><title>סיור בבית</title>
+<link rel="stylesheet" href="app.css"><script type="importmap">{"imports":{"three":"./lib/three.module.js","three/addons/":"./lib/addons/"}}</script></head><body>
+<canvas id="c" aria-label="סיור תלת־ממדי בבית"></canvas>
+<header id="top"><div id="styles" role="tablist" aria-label="סגנון עיצוב"></div><button id="dn" aria-pressed="false" aria-label="מעבר בין יום ללילה"><i></i><b>יום</b></button></header>
+<div id="nav"><div id="areas" role="tablist" aria-label="קומות ואזורים"></div><nav id="rooms" aria-label="מעבר בין חדרים"></nav></div>
+<div id="tools"><button id="free">סיור חופשי</button><button id="over" aria-pressed="false">מבט על</button><button id="add">הוספת רהיט</button><button id="shell">קירות ורצפה</button><button id="reset">איפוס</button></div>
+<button id="apt" hidden>לעבור ליחידה</button><button id="exit">יציאה מהסיור</button><button id="gyro" hidden></button><div id="rn" role="status"></div>
+<div id="joy" aria-label="הליכה"><i></i></div>
+<section id="sheet" hidden aria-live="polite"></section><div id="toast" role="status"></div><div id="hint"></div>
+<div id="load"><div><h1>סיור בבית</h1><p id="lt">טוען את הבית</p><div id="bar"><i></i></div></div></div>
+<script type="module" src="main.js"></script></body></html>
