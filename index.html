@@ -1,5 +1,5 @@
 <!doctype html><html lang="he" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover"><meta name="robots" content="noindex,nofollow"><meta name="theme-color" content="#1b1a18"><title>סיור בבית</title>
-<link rel="stylesheet" href="app.css?v=d7208783"><link rel="modulepreload" href="tour.js?v=d7208783"><script>window.VER='d7208783';(()=>{const m=matchMedia('(pointer:coarse)').matches||innerWidth<760,z=typeof DecompressionStream!=='undefined'?'.gz':'',P=window.PF={},g=(u,e)=>{P[u+e]=fetch(u+e+'?v='+VER)};for(const u of['house2/lm.json','house2/plan.json','items/items.json'])g(u,'');for(const u of['house2/env.rgbe','house2/INT.glb','house2/KIT.glb','house2/LAWN.glb','house2/OUT.glb','house2/GAR.glb'])g(u,z)})()</script></head><body>
+<link rel="stylesheet" href="app.css?v=9d073f5e"><link rel="modulepreload" href="tour.js?v=9d073f5e"><script>window.VER='9d073f5e';(()=>{const m=matchMedia('(pointer:coarse)').matches||innerWidth<760,z=typeof DecompressionStream!=='undefined'?'.gz':'',P=window.PF={},g=(u,e)=>{P[u+e]=fetch(u+e+'?v='+VER)};for(const u of['house2/lm.json','house2/plan.json','items/items.json'])g(u,'');for(const u of[m?'house2/env_s.rgbe':'house2/env.rgbe','house2/INT.glb','house2/KIT.glb','house2/LAWN.glb','house2/OUT.glb'])g(u,z)})()</script></head><body>
 <canvas id="c" aria-label="סיור תלת־ממדי בבית"></canvas>
 <header id="top"><div id="styles" role="tablist" aria-label="סגנון עיצוב"></div><button id="dn" aria-pressed="false" aria-label="מעבר בין יום ללילה"><i></i><b>יום</b></button></header>
 <div id="nav"><div id="areas" role="tablist" aria-label="קומות ואזורים"></div><nav id="rooms" aria-label="מעבר בין חדרים"></nav></div>
@@ -8,4 +8,4 @@
 <div id="joy" aria-label="הליכה"><i></i></div>
 <section id="sheet" hidden aria-live="polite"></section><div id="toast" role="status"></div><div id="hint"></div>
 <div id="load"><div><h1>סיור בבית</h1><p id="lt">טוען את הבית</p><div id="bar"><i></i></div></div></div>
-<script type="module" src="tour.js?v=d7208783"></script><script>if('serviceWorker'in navigator&&location.protocol==='https:')addEventListener('load',()=>navigator.serviceWorker.register('sw.js').catch(()=>{}))</script></body></html>
+<script type="module" src="tour.js?v=9d073f5e"></script><script>navigator.serviceWorker?.getRegistrations().then(l=>l.forEach(r=>{if(r.scope.includes('/house-tour/'))r.unregister()})).catch(()=>{})</script></body></html>
