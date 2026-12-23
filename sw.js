@@ -1,5 +1,5 @@
 // keeps the tour on the phone, so the next visit opens at once
-const V='3c097a65',N='house-tour-';
+const V='1d3457ee',N='house-tour-';
 self.addEventListener('install',()=>self.skipWaiting());
 self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(n=>n.startsWith(N)&&n!==N+V).map(n=>caches.delete(n)))).then(()=>self.clients.claim())));
 self.addEventListener('fetch',e=>{const u=new URL(e.request.url);if(e.request.method!=='GET'||u.origin!==location.origin||u.searchParams.get('v')!==V)return;
